@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness With Hemat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Fitness With Hemat</h1>
+    <p>Full-body programs • Calorie & macro guide • Muscle-specific exercises</p>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Your Information</h2>
+      <label>Gender:
+        <select id="gender">
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+          <option value="other">Other</option>
+        </select>
+      </label>
+
+      <label>Age:
+        <input type="number" id="age" placeholder="e.g. 25">
+      </label>
+
+      <label>Weight (kg):
+        <input type="number" id="weight" placeholder="e.g. 70">
+      </label>
+
+      <label>Height (cm):
+        <input type="number" id="height" placeholder="e.g. 175">
+      </label>
+
+      <label>Activity Level:
+        <select id="activity">
+          <option value="1.2">Sedentary</option>
+          <option value="1.375">Lightly active</option>
+          <option value="1.55">Moderately active</option>
+          <option value="1.725">Very active</option>
+        </select>
+      </label>
+
+      <label>Goal:
+        <select id="goal">
+          <option value="maintain">Maintain</option>
+          <option value="lose">Lose fat</option>
+          <option value="gain">Gain muscle</option>
+        </select>
+      </label>
+
+      <label>Muscle Focus (optional):
+        <select id="muscle">
+          <option value="full">Full body</option>
+          <option value="chest">Chest</option>
+          <option value="back">Back</option>
+          <option value="shoulders">Shoulders</option>
+          <option value="arms">Arms</option>
+          <option value="legs">Legs</option>
+          <option value="glutes">Glutes</option>
+          <option value="core">Core</option>
+        </select>
+      </label>
+
+      <button id="generateBtn">Generate Plan</button>
+      <button id="resetBtn">Reset</button>
+    </section>
+
+    <section class="results-section">
+      <h2>Your Results</h2>
+      <p><strong>Calories:</strong> <span id="calories">—</span></p>
+      <p><strong>Macros (P / C / F):</strong> <span id="macros">—</span></p>
+      <p><strong>BMI:</strong> <span id="bmi">—</span></p>
+      <h3>Plan:</h3>
+      <ul id="plan"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Fitness With Hemat. For educational purposes only.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+<!-- Workout Plan Section -->
+<section id="workout-plan">
+  <h2>Weekly Workout Plan</h2>
+  <div id="plan"></div>
+</section>

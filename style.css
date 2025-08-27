@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #1f2937;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  color: #22d3ee;
+}
+
+main {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+section {
+  flex: 1;
+  background: #111827;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin: 10px 0;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#generateBtn {
+  background: #22d3ee;
+  color: black;
+  font-weight: bold;
+}
+
+#resetBtn {
+  background: #6b7280;
+  color: white;
+}
+#workout-plan {
+  margin: 2rem 0;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+#workout-plan h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.day-plan {
+  border-bottom: 1px solid #ddd;
+  padding: 0.5rem 0;
+}
+
+.day-plan h3 {
+  color: #0077cc;
+}
+
+.day-plan p {
+  margin: 0.2rem 0 0.2rem 1rem;
+  color: #444;
+}
